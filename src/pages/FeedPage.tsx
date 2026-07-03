@@ -61,7 +61,7 @@ const FeedPage: React.FC = () => {
                 onlyUser: showOnlyMyPosts,
                 since: isInitialLoad ? null : newestPostTimestampRef.current,
                 before: isInitialLoad ? null : oldestPostTimestampRef.current,
-                limit: 3
+                limit: 10
             });
             console.log(data)
             setPosts((prev) => {
